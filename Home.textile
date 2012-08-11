@@ -1,1 +1,1 @@
-* [[Install:MacOSX]]
+* [[Installation, Mac OS X]]
