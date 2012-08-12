@@ -4,7 +4,7 @@ _Tested on 10.10 Server_.
 
 ## Install pre-requirements
 
-    sudo port install python2.7 build-essential mysql-client mysql-server
+    sudo port install python2.7 build-essential mysql-client mysql-server libxml2-dev libxslt-dev
     sudo easy_install -U virtualenv
 
 ## Install ponylib
@@ -28,6 +28,7 @@ _Tested on 10.10 Server_.
 ### D. Install requirements
     
     pip install -r requirements.txt
+    # (may takes a few minutes)
     
 ### E. Configure
 
