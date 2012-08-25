@@ -5,7 +5,7 @@
 
 ## Manual
   
-  * [[Usage]]
+  * [[Usage]] (Rus: [[Использование]])
 
 ## Development
   
