@@ -6,7 +6,7 @@
 ## Manual
   
   * [[Usage]] (Rus: [[Использование]])
-  * [[Supported RDBMS]]
+  * [[Supported RDBMS|RDBMS]]
 
 ## Development
   
