@@ -1,5 +1,4 @@
 ## Supported RDBMS
-
+* PostgreeSQL - from 0.1beta (**recomended**)
 * MySQL - from begin
-* PostgreeSQL - from 0.2beta
 * SQLite - future releases
