@@ -1,6 +1,6 @@
 ## Supported RDBMS
-* PostgreeSQL - **recomended**
+* PostgreeSQL (tested on 8.3+) - **recomended**
 
 ## Future releases
-* MySQL
+* MySQL Server/Percona Server (5.1+)
 * SQLite
