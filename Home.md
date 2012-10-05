@@ -10,4 +10,5 @@
 
 ## Development
   
-  * [[Run tests|Tests]]
+  * [[Run tests|Tests]] (Rus: [[Запуск тестов|Тесты]])
+  * [[Search model]] (Rus: [[Модель поиска]])
