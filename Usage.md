@@ -18,14 +18,14 @@
 
 <tr>
 <td>
-<tt>manage.py pl_scan path/to/lib/root</tt>
+<tt>manage.py <b>pl_scan</b> path/to/lib/root</tt>
 </td>
 <td>Add books from dir to library</td>
 </tr>
 
 <tr>
 <td>
-<tt>manage.py pl_drop_index</tt>
+<tt>manage.py <b>pl_drop_index</b></tt>
 </td>
 <td>Drop search index. This cannot be undone.</td>
 </tr>
