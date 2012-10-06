@@ -1,13 +1,6 @@
 ## Prepare
 
-settings/settings_db.py (uncomment):
-```
-'TEST_COLLATION': 'utf8_general_ci',
-'TEST_CHARSET': 'utf8',
-'TEST_NAME' : 'ponylib_test'
-```
-
-Allow db user access to database `ponylib_test`.
+**TODO**
 
 ## Run
 
