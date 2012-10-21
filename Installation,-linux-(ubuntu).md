@@ -1,15 +1,18 @@
 # Installation (Ubuntu)
 
-_Tested on 10.10 Server_.
+_Tested on 12.04 Ubuntu Server_.
 
 ## Install pre-requirements
 
-    sudo port install python2.7 build-essential mysql-client mysql-server libxml2-dev libxslt-dev
+    sudo apt-get install python2.7 python-setuptools build-essential libxml2-dev libxslt-dev
     sudo easy_install -U virtualenv
+    
+    #for PostgreSQL
+    sudo apt-get install postgresql-server-dev-9.1
 
 ## Install ponylib
 
-### A. choose parent folder (for example at your home dir)
+### A. choose project folder (for example at your home dir)
 
     cd ~/
 
@@ -27,12 +30,20 @@ _Tested on 10.10 Server_.
 
 ### D. Install requirements
     
+    #simple
     pip install -r requirements.txt
+    
+    #or with PostgreSQL
+    pip install -r requirements_postgre.txt
+    
+    #or with MySQL
+    pip install -r requirements_mysql.txt
+    
     # (may takes a few minutes)
     
 ### E. Configure
 
-    cp settings/settings_db.py.example settings/settings_db.py
+    cp settings/settings.json.example settings/settings_db.py
     nano settings/settings_db.py
     
     cp settings/settings_lang.py.example settings/settings_lang.py
