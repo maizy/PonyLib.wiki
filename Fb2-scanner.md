@@ -1,7 +1,7 @@
 <table>
 <thead>
 <tr>
-<th>Command</th>
+<th width="40%">Command</th>
 <th>Description</th>
 </tr>
 </thead>
