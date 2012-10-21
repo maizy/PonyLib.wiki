@@ -16,6 +16,7 @@
 <li>[[Command line tools]]</li>
 <ul>
 <li>[[Setup text search engine]]</li>
+<li>[[FB2 scanner]]</li>
 </ul>
 
 </ul>
