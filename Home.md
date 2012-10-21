@@ -13,7 +13,11 @@
 
 <h3>Manual</h3>
 <ul>
+<li>[[Command line tools]]</li>
+<ul>
 <li>[[Setup text search engine]]</li>
+</ul>
+
 </ul>
 
 <h3>Development</h3>
