@@ -6,13 +6,13 @@
 
 All tests:
 ```bash
-cd src/
-./manage.py test ponylib
+cd ponylib/
+vfab test
 ```
 
 
 Some tests, faster, without db:
 ```bash
-cd src/
-./manage.py test ponylib --settings='ponylib.settings_no_db_tests'
+cd ponylib/
+vfab test.fast
 ```
