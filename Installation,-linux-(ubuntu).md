@@ -43,23 +43,15 @@ _Tested on 12.04 Ubuntu Server_.
     
 ### E. Configure
 
-    cp settings/settings.json.example settings/settings_db.py
-    nano settings/settings_db.py
+    cp settings/settings.json.example settings/settings.json
+    nano settings/settings.json
     
-    cp settings/settings_lang.py.example settings/settings_lang.py
-    nano settings/settings_lang.py
-    
-    cp settings/settings_time_zone.py.example settings/settings_time_zone.py
-    nano settings/settings_time_zone.py
-    
-### F. DB, migration
+### F. DB, migration, search engine
  
-Add database and user.
+Add database and user at yout RDBMS.
+Then run:
 
-Migrate:
-
-    src/manage.py syncdb
-    src/manage.py migrate
+    fab install
 
 ### G. Add Fast-CGI server init.d launcher and nginx host
 
