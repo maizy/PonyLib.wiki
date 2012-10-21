@@ -53,6 +53,10 @@ Then run:
 
     fab install
 
+Then setup search engine:
+
+    fab search.setup_engine
+
 ### G. Add Fast-CGI server init.d launcher and nginx host
 
 TODO.
