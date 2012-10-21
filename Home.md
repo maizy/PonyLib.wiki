@@ -13,7 +13,7 @@
 
 <h3>Manual</h3>
 <ul>
-<li>[[Console commands|Usage]]</li>
+<li>[[Setup text search engine]]</li>
 </ul>
 
 <h3>Development</h3>
