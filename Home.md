@@ -13,6 +13,7 @@
 
 <h3>Manual</h3>
 <ul>
+<li>[[settings.json]]</li>
 <li>[[Command line tools]]</li>
 <ul>
 <li>[[Setup text search engine]]</li>
