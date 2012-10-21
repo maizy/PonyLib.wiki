@@ -16,7 +16,7 @@
 <li>[[settings.json]]</li>
 <li>[[Command line tools]]</li>
 <ul>
-<li>[[Setup text search engine]]</li>
+<li>[[Text search engine utils]]</li>
 <li>[[FB2 scanner]]</li>
 </ul>
 
